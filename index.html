@@ -1,11 +1,49 @@
-<iframe
-  src="https://calendar.google.com/calendar/embed?src=1284608b33eaf3925d7f7eff6ebd8020f1183567db711d82316ba04a77a0da4c%40group.calendar.google.com&color=%238B1E3F&src=a5f9f9dc61fad523763938ace60c118bccfa35d4a23440601a02a5fe586785e6%40group.calendar.google.com&color=%23F6A623&src=a686094c330946da4cd926b7fb4dce62ac57d48154bedfc8eed5caa92b68da07%40group.calendar.google.com&color=%235A5A5A&src=0bbb16cc59cffffc2dcf1ff9b2bcc142c692093cb006a7543ccc8d583d9b0045%40group.calendar.google.com&color=%235E8C31&ctz=Asia%2FTokyo"
-  style="border: 0"
-  width="800"
-  height="600"
-  frameborder="0"
-  scrolling="no">
-</iframe>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予定カレンダー</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
+    body {
+      margin: 0;
+      padding: 32px clamp(16px, 5vw, 72px);
+      background: #f4f6f8;
+    }
 
-<!-- <iframe src="https://calendar.google.com/calendar/embed?src=a686094c330946da4cd926b7fb4dce62ac57d48154bedfc8eed5caa92b68da07%40group.calendar.google.com&ctz=Asia%2FTokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe> -->
+    .calendar-container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px;
+      background: #fff;
+      border: 1px solid #e2e6ea;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(31, 41, 55, 0.08);
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: min(760px, calc(100vh - 96px));
+      min-height: 600px;
+      border: 0;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="calendar-container">
+    <iframe
+      src="https://calendar.google.com/calendar/embed?src=1284608b33eaf3925d7f7eff6ebd8020f1183567db711d82316ba04a77a0da4c%40group.calendar.google.com&color=%238B1E3F&src=a5f9f9dc61fad523763938ace60c118bccfa35d4a23440601a02a5fe586785e6%40group.calendar.google.com&color=%23F6A623&src=a686094c330946da4cd926b7fb4dce62ac57d48154bedfc8eed5caa92b68da07%40group.calendar.google.com&color=%235A5A5A&src=0bbb16cc59cffffc2dcf1ff9b2bcc142c692093cb006a7543ccc8d583d9b0045%40group.calendar.google.com&color=%235E8C31&ctz=Asia%2FTokyo"
+      title="Googleカレンダー"
+      frameborder="0"
+      scrolling="no">
+    </iframe>
+  </main>
+</body>
+</html>
